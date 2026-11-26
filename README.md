@@ -59,11 +59,9 @@ Les liens sont aussi cliquables sur la page de garde. Ils ouvrent les cartes Luc
 
 Les cinq diagrammes décrivent le même système. Pour contrôler le travail :
 
-- chaque cas d'utilisation doit se retrouver dans une activité ou une séquence ;
-- les objets des séquences doivent exister dans le diagramme de classes ;
-- les composants doivent héberger les responsabilités des classes ;
-- les règles RG05 (refus par défaut) et RG06 (jamais de coupure du moteur en marche) doivent être respectées partout.
-
+- chaque cas d'utilisation se retrouve dans une activité ou une séquence ;
+- les objets des séquences existe dans le diagramme de classes ;
+- les composants héberge les responsabilités des classes ;
 
 ## 4. Principes à retenir
 
