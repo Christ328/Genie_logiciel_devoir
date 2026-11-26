@@ -10,6 +10,8 @@
 | Établissement | UNSTIM, site d'Abomey |
 | Année académique | 2026-2027 |
 
+Il faut noter que le word qui avait soumis ne fonctionnait pas correctement et donc un nouveau pdf a été soumis avec les liens fonctionnant correctement . Notons qu'avant ça , les liens avaient été placés dans le README régulièrement . 
+
 ## 1. Contexte
 
 En janvier 2025, l'UNSTIM a enregistré quatre cas de vols de motos. La présidente des étudiants a lancé un hackathon pour sécuriser les motos grâce à un démarrage biométrique. Ce travail présente l'analyse complète du dispositif et sa modélisation en cinq diagrammes UML.
@@ -22,6 +24,8 @@ En janvier 2025, l'UNSTIM a enregistré quatre cas de vols de motos. La préside
 | Lien 1 (Lucidchart) | Diagrammes de **cas d'utilisation**, de **classes** et d'**activités**. |
 | Lien 2 (Lucidchart) | Diagrammes de **séquence** et de **composants**. |
 | `README.md` | Ce guide d'utilisation. |
+
+Voici les liens 
 
 https://lucid.app/lucidchart/4a714632-3529-485b-96a4-6fa2e61a38d3/edit?viewport_loc=-1844%2C-1042%2C3508%2C2128%2C0_0&invitationId=inv_8fa9a658-374a-44b6-a07c-095a4bcd0999
 
