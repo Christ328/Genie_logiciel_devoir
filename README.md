@@ -11,6 +11,7 @@
 | Année académique | 2026-2027 |
 
 Il faut noter que le word qui avait soumis ne fonctionnait pas correctement et donc un nouveau pdf a été soumis avec les liens fonctionnant correctement . Notons qu'avant ça , les liens avaient été placés dans le README régulièrement . 
+Les liens ne marchent dans le document qu'après avoir téléchargé le document sinon le télécharger dans le README ci après
 
 ## 1. Contexte
 
